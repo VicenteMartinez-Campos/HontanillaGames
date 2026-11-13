@@ -1,0 +1,12 @@
+.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-superficie);
+    padding: 0.75rem 1.5rem;
+    border-bottom: 1px solid var(--color-borde);
+
+    &__logo {
+        font-weight: bold;
+    }
+}

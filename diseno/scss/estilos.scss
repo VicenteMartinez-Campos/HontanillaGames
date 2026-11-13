@@ -1,0 +1,33 @@
+@use 'variables';
+@use 'barra';
+@use 'menu';
+@use 'tarjetas';
+@use 'botones';
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.principal {
+    flex: 1;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+}

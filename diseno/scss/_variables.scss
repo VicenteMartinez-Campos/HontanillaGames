@@ -1,0 +1,21 @@
+:root, [data-theme="dark"] {
+    --color-fondo: #0f172a;
+    --color-superficie: #1e293b;
+    --color-texto: #f8fafc;
+    --color-texto-secundario: #94a3b8;
+    --color-borde: #334155;
+    --color-primario: #8b5cf6;
+    --color-aura: #fbbf24;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --color-fondo: #f8fafc;
+        --color-superficie: #ffffff;
+        --color-texto: #0f172a;
+        --color-texto-secundario: #64748b;
+        --color-borde: #e2e8f0;
+        --color-primario: #7c3aed;
+        --color-aura: #d97706;
+    }
+}
