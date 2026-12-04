@@ -8,4 +8,4 @@ En este documento se detallan los recursos, librerías y herramientas externas u
 
 ## 🎨 Recursos y Elementos Visuales
 * **Sistema Tipográfico:** Tipografía nativa del sistema (`system-ui`) para garantizar la accesibilidad y el rendimiento óptimo.
-* **Iconografía:** Emojis estándar del sistema operativo para representar monedas (aura) y elementos de equipamiento.
+* **Iconografía:** Emojis estándar del sistema operativo para representar monedas (aura) y elementos de equipamiento, asegurando compatibilidad universal sin dependencias de fuentes externas de iconos.
